@@ -1,0 +1,13 @@
+{
+  "_id": "69b3b8345ba9d61d88b74717",
+  "name": "Head Delivery - Dindigul",
+  "email": "delivery.dindigul@agro.com",
+  "password": "$2b$10$uTEWRsbUISEfzArbCrGL3euNMpNtshV6WCtc.gpLcO8pkYiy4srYu",
+  "role": "delivery",
+  "phone": "9876543210",
+  "address": "Dindigul",
+  "district": "Dindigul",
+  "createdAt": "2026-03-13T07:09:40.706Z",
+  "updatedAt": "2026-03-13T07:09:40.706Z",
+  "__v": 0
+}

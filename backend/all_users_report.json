@@ -1,0 +1,310 @@
+[
+  {
+    "_id": "69b2cd0aea24df8c474e9c8a",
+    "name": "kalilshwaran",
+    "email": "kalishwaran7639@gmail.com",
+    "role": "farmer",
+    "district": "Dindigul"
+  },
+  {
+    "_id": "69b2d447aa859a4221617c24",
+    "name": "Head District Admin - Chennai",
+    "email": "head.chennai@agro.com",
+    "role": "delivery-head",
+    "district": "Dindigul"
+  },
+  {
+    "_id": "69b39f84409afee06757f29c",
+    "name": "Divakar",
+    "email": "divakar1809@gmail.com",
+    "role": "buyer",
+    "district": "Dindigul"
+  },
+  {
+    "_id": "69b3b8345ba9d61d88b74705",
+    "name": "Head Delivery - Ariyalur",
+    "email": "delivery.ariyalur@agro.com",
+    "role": "delivery",
+    "district": "Ariyalur"
+  },
+  {
+    "_id": "69b3b8345ba9d61d88b74708",
+    "name": "Head Delivery - Chengalpattu",
+    "email": "delivery.chengalpattu@agro.com",
+    "role": "delivery",
+    "district": "Chengalpattu"
+  },
+  {
+    "_id": "69b3b8345ba9d61d88b7470b",
+    "name": "Head Delivery - Chennai",
+    "email": "delivery.chennai@agro.com",
+    "role": "delivery",
+    "district": "Chennai"
+  },
+  {
+    "_id": "69b3b8345ba9d61d88b7470e",
+    "name": "Head Delivery - Coimbatore",
+    "email": "delivery.coimbatore@agro.com",
+    "role": "delivery",
+    "district": "Coimbatore"
+  },
+  {
+    "_id": "69b3b8345ba9d61d88b74711",
+    "name": "Head Delivery - Cuddalore",
+    "email": "delivery.cuddalore@agro.com",
+    "role": "delivery",
+    "district": "Cuddalore"
+  },
+  {
+    "_id": "69b3b8345ba9d61d88b74714",
+    "name": "Head Delivery - Dharmapuri",
+    "email": "delivery.dharmapuri@agro.com",
+    "role": "delivery",
+    "district": "Dharmapuri"
+  },
+  {
+    "_id": "69b3b8345ba9d61d88b74717",
+    "name": "Head Delivery - Dindigul",
+    "email": "delivery.dindigul@agro.com",
+    "role": "delivery",
+    "district": "Dindigul"
+  },
+  {
+    "_id": "69b3b8345ba9d61d88b7471a",
+    "name": "Head Delivery - Erode",
+    "email": "delivery.erode@agro.com",
+    "role": "delivery",
+    "district": "Erode"
+  },
+  {
+    "_id": "69b3b8345ba9d61d88b7471d",
+    "name": "Head Delivery - Kallakurichi",
+    "email": "delivery.kallakurichi@agro.com",
+    "role": "delivery",
+    "district": "Kallakurichi"
+  },
+  {
+    "_id": "69b3b8345ba9d61d88b74720",
+    "name": "Head Delivery - Kancheepuram",
+    "email": "delivery.kancheepuram@agro.com",
+    "role": "delivery",
+    "district": "Kancheepuram"
+  },
+  {
+    "_id": "69b3b8355ba9d61d88b74723",
+    "name": "Head Delivery - Karur",
+    "email": "delivery.karur@agro.com",
+    "role": "delivery",
+    "district": "Karur"
+  },
+  {
+    "_id": "69b3b8355ba9d61d88b74726",
+    "name": "Head Delivery - Krishnagiri",
+    "email": "delivery.krishnagiri@agro.com",
+    "role": "delivery",
+    "district": "Krishnagiri"
+  },
+  {
+    "_id": "69b3b8355ba9d61d88b74729",
+    "name": "Head Delivery - Madurai",
+    "email": "delivery.madurai@agro.com",
+    "role": "delivery",
+    "district": "Madurai"
+  },
+  {
+    "_id": "69b3b8355ba9d61d88b7472c",
+    "name": "Head Delivery - Mayiladuthurai",
+    "email": "delivery.mayiladuthurai@agro.com",
+    "role": "delivery",
+    "district": "Mayiladuthurai"
+  },
+  {
+    "_id": "69b3b8355ba9d61d88b7472f",
+    "name": "Head Delivery - Nagapattinam",
+    "email": "delivery.nagapattinam@agro.com",
+    "role": "delivery",
+    "district": "Nagapattinam"
+  },
+  {
+    "_id": "69b3b8355ba9d61d88b74732",
+    "name": "Head Delivery - Kanniyakumari",
+    "email": "delivery.kanniyakumari@agro.com",
+    "role": "delivery",
+    "district": "Kanniyakumari"
+  },
+  {
+    "_id": "69b3b8355ba9d61d88b74735",
+    "name": "Head Delivery - Namakkal",
+    "email": "delivery.namakkal@agro.com",
+    "role": "delivery",
+    "district": "Namakkal"
+  },
+  {
+    "_id": "69b3b8355ba9d61d88b74738",
+    "name": "Head Delivery - Perambalur",
+    "email": "delivery.perambalur@agro.com",
+    "role": "delivery",
+    "district": "Perambalur"
+  },
+  {
+    "_id": "69b3b8355ba9d61d88b7473b",
+    "name": "Head Delivery - Pudukkottai",
+    "email": "delivery.pudukkottai@agro.com",
+    "role": "delivery",
+    "district": "Pudukkottai"
+  },
+  {
+    "_id": "69b3b8355ba9d61d88b7473e",
+    "name": "Head Delivery - Ramanathapuram",
+    "email": "delivery.ramanathapuram@agro.com",
+    "role": "delivery",
+    "district": "Ramanathapuram"
+  },
+  {
+    "_id": "69b3b8355ba9d61d88b74741",
+    "name": "Head Delivery - Ranipet",
+    "email": "delivery.ranipet@agro.com",
+    "role": "delivery",
+    "district": "Ranipet"
+  },
+  {
+    "_id": "69b3b8355ba9d61d88b74744",
+    "name": "Head Delivery - Salem",
+    "email": "delivery.salem@agro.com",
+    "role": "delivery",
+    "district": "Salem"
+  },
+  {
+    "_id": "69b3b8355ba9d61d88b74747",
+    "name": "Head Delivery - Sivagangai",
+    "email": "delivery.sivagangai@agro.com",
+    "role": "delivery",
+    "district": "Sivagangai"
+  },
+  {
+    "_id": "69b3b8355ba9d61d88b7474a",
+    "name": "Head Delivery - Tenkasi",
+    "email": "delivery.tenkasi@agro.com",
+    "role": "delivery",
+    "district": "Tenkasi"
+  },
+  {
+    "_id": "69b3b8365ba9d61d88b7474d",
+    "name": "Head Delivery - Thanjavur",
+    "email": "delivery.thanjavur@agro.com",
+    "role": "delivery",
+    "district": "Thanjavur"
+  },
+  {
+    "_id": "69b3b8365ba9d61d88b74750",
+    "name": "Head Delivery - Theni",
+    "email": "delivery.theni@agro.com",
+    "role": "delivery",
+    "district": "Theni"
+  },
+  {
+    "_id": "69b3b8365ba9d61d88b74753",
+    "name": "Head Delivery - Thiruvallur",
+    "email": "delivery.thiruvallur@agro.com",
+    "role": "delivery",
+    "district": "Thiruvallur"
+  },
+  {
+    "_id": "69b3b8365ba9d61d88b74756",
+    "name": "Head Delivery - Thiruvarur",
+    "email": "delivery.thiruvarur@agro.com",
+    "role": "delivery",
+    "district": "Thiruvarur"
+  },
+  {
+    "_id": "69b3b8365ba9d61d88b74759",
+    "name": "Head Delivery - Thoothukudi",
+    "email": "delivery.thoothukudi@agro.com",
+    "role": "delivery",
+    "district": "Thoothukudi"
+  },
+  {
+    "_id": "69b3b8365ba9d61d88b7475c",
+    "name": "Head Delivery - Trichirappalli",
+    "email": "delivery.trichirappalli@agro.com",
+    "role": "delivery",
+    "district": "Trichirappalli"
+  },
+  {
+    "_id": "69b3b8365ba9d61d88b7475f",
+    "name": "Head Delivery - Thirunelveli",
+    "email": "delivery.thirunelveli@agro.com",
+    "role": "delivery",
+    "district": "Thirunelveli"
+  },
+  {
+    "_id": "69b3b8365ba9d61d88b74762",
+    "name": "Head Delivery - Tirupathur",
+    "email": "delivery.tirupathur@agro.com",
+    "role": "delivery",
+    "district": "Tirupathur"
+  },
+  {
+    "_id": "69b3b8365ba9d61d88b74765",
+    "name": "Head Delivery - Tiruppur",
+    "email": "delivery.tiruppur@agro.com",
+    "role": "delivery",
+    "district": "Tiruppur"
+  },
+  {
+    "_id": "69b3b8365ba9d61d88b74768",
+    "name": "Head Delivery - Tiruvannamalai",
+    "email": "delivery.tiruvannamalai@agro.com",
+    "role": "delivery",
+    "district": "Tiruvannamalai"
+  },
+  {
+    "_id": "69b3b8365ba9d61d88b7476b",
+    "name": "Head Delivery - The Nilgiris",
+    "email": "delivery.thenilgiris@agro.com",
+    "role": "delivery",
+    "district": "The Nilgiris"
+  },
+  {
+    "_id": "69b3b8365ba9d61d88b7476e",
+    "name": "Head Delivery - Vellore",
+    "email": "delivery.vellore@agro.com",
+    "role": "delivery",
+    "district": "Vellore"
+  },
+  {
+    "_id": "69b3b8365ba9d61d88b74771",
+    "name": "Head Delivery - Viluppuram",
+    "email": "delivery.viluppuram@agro.com",
+    "role": "delivery",
+    "district": "Viluppuram"
+  },
+  {
+    "_id": "69b3b8375ba9d61d88b74774",
+    "name": "Head Delivery - Virudhunagar",
+    "email": "delivery.virudhunagar@agro.com",
+    "role": "delivery",
+    "district": "Virudhunagar"
+  },
+  {
+    "_id": "69b3c33d38db12c53845b8f3",
+    "name": "Admin User",
+    "email": "admin@agro.com",
+    "role": "admin",
+    "district": "Admin HQ"
+  },
+  {
+    "_id": "69b3c593a9b2c77e2ec492af",
+    "name": "Dindigul Delivery Partner 1",
+    "email": "partner.dindigul@agro.com",
+    "role": "delivery",
+    "district": "Dindigul"
+  },
+  {
+    "_id": "69b3c893a84827203e308d87",
+    "name": "mohamedfaizal",
+    "email": "mohamedfaizal0010@gmail.com",
+    "role": "farmer",
+    "district": "Chennai"
+  }
+]
